@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="book.css">
+    <title>Booking Website</title>
+</head>
+<body>
+    <div class="container">
+        <img src="img1.jpg" alt="Description of the image" class="background-image">
+    </div>
+    <header>
+        <h1>BOOKING PAGE</h1>
+    </header>
+
+    <main>
+        <section id="booking-form">
+            <h2>Book here</h2>
+            <form action="{{ url_for('process_booking') }}" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="date">Date:</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="time">Time:</label>
+                <input type="time" id="time" name="time" required>
+
+                <label for="payment">Mode of Payment:</label>
+                <select id="payment" name="payment" required>
+                    <option value="credit_card">Credit Card</option>
+                    <option value="debit_card">Debit Card</option>
+                    <option value="paypal">PayPal</option>
+                    <!-- Add more options as needed -->
+                 </select>
+                </br>
+
+                <button type="submit">Book Now</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Booking Website. All rights reserved.</p>
+    </footer>
+</body>
+</html>

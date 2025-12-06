@@ -1,0 +1,372 @@
+/* style */
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+}
+.slider-container {
+    height: 70vh;
+    width: 70vw;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+}
+.bgimage {
+    background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("BG.jpg");
+    background-size: 100%;
+    width: 100%;
+    height: auto; /* Change from 100vh to auto */
+    min-height: 100vh; /* Add this line */
+    overflow: hidden; /* Add this line */
+    position: relative; /* Add this line */
+    z-index: 0; /* Add this line */
+}
+
+.menu{
+    width: 100%;
+    height: 100px;
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    width: 100px; /* Adjust as needed */
+    height: auto; /* Ensures the aspect ratio is maintained */
+    margin-left: 20px; /* Adjust the spacing from the left side */
+}
+
+.leftmenu{
+    width: 20%;
+    line-height: 100Px;
+    float: left;
+    color: #fff;
+    font-size: 20px;
+}
+.leftmenu h4{
+    padding-left: 70px;
+    font-weight: bold;
+    color: white;
+    font-size: 22px;
+    font-family: 'montserrat', sans-serif;
+}
+.rightmenu{
+    width: 60%;
+    height: 100Px;
+    float: right;
+}
+.rightmenu ul{
+    margin-left: 200px;
+}
+.rightmenu ul li{
+    display: inline-block;
+    font-family: 'montserrat', sans-serif ;
+    list-style: none;
+    font-size: 15px;
+    color: white;
+    font-weight: bold;
+    line-height: 100px;
+    margin-left: 40px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+.rightmenu ul li:hover{
+    color: #00ccff;
+}
+#firstlist{
+   color: #00ccff; 
+}
+.text {
+    width: 100%;
+    margin-top: 70px; /* Adjust this value as needed */
+    text-transform: uppercase;
+    text-align: center;
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.btn {
+    z-index: 2;
+}
+
+.text h4{
+    font-size: 14px;
+    font-family: 'open sans', sans-serif;
+}
+.text h1{
+    font-size: 62px;
+    font-family: 'montserrat', sans-serif ;
+    font-weight: 700px;
+    margin: 14px 0px;
+}
+.text h3{
+    font-size: 15px;
+    font-family: 'open sans', sans-serif;
+}
+.btn{
+    background-color: rgba(255,255,255, 0.164);
+    color: white;
+    font-family: 'montserrat', sans-serif ;
+    border: none;
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    line-height: 40px;
+    width: 150px;
+    margin-top: 25px;
+    border: 3px solid white;
+    cursor: pointer;
+    box-sizing: border-box;
+    outline: none;
+}
+.btn a {
+    color:rgb(2, 253, 6) /* your desired text color */;
+    text-decoration: none; /* Remove underline */
+}
+.btn:hover  {
+    background-color: white;
+    color: black;
+}
+
+/* Dropdown container */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* Dropdown button */
+.dropbtn {
+    background-color: transparent;
+    color: white;
+    padding: 16px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Dropdown content (hidden by default) */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f99e;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+    
+}
+
+/* Links inside the dropdown */
+.dropdown-content a {
+    color: black;
+    padding: 8px 16px;
+    text-decoration: none;
+    display: block;
+    line-height: 50px; 
+    font-weight: bold;
+}
+
+/* Change color of dropdown links on hover */
+.dropdown-content a:hover {
+    background-color: #ddd;
+}
+
+/* Show the dropdown menu on hover */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Change the background color of the dropdown button when the dropdown content is shown */
+.dropdown:hover .dropbtn {
+    background-color: #3e8e41;
+}
+
+/* Arrow for dropdown */
+.dropdown::after {
+    content: "\25BC"; /* Unicode for down arrow */
+    font-size: 12px; /* Adjust the size of the arrow */
+    position: absolute;
+    top: calc(50% - 1px); /* Adjusted top position */
+    right: -15px; /* Adjusted right position */
+    transform: translateY(-50%);
+    pointer-events: none; /* Make the arrow not clickable */
+}
+
+/* Show the dropdown content on hover */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.rightmenu ul li.about-us a {
+    color: white; /* Default color for the About Us link */
+    text-decoration: none; /* Remove underline */
+    font-weight: bold;
+}
+
+.rightmenu ul li.about-us a:hover {
+    color: #00ccff; /* Change color on hover */
+}
+.contact{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.096),rgba(0, 0, 0, 0.55)),url(img/3.jpg);
+
+    position: relative;
+    background-position: center;
+    background-size: cover;
+
+}
+.contact h1{
+    color: #fff;
+    margin-left: 200px;
+}
+.contactinfo{
+    padding: 0%;
+}
+.logo1{
+    width: 160px;
+    cursor: pointer;
+    left: 30px;
+    padding-left: 3%;
+    padding-top: 2%; 
+}
+.box3{
+    max-width: 200px;
+    position: relative;
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 10px 35px;
+    height: 55px;
+    margin-left: 100px;
+}
+.box3 h1{
+    margin-left: 25px;
+    width: 50%;
+}
+.box3 p{
+    margin-left: 10px;
+    width: 200%
+
+}
+ .icon{
+    width: 30px;
+    
+ }
+ .text1{
+    color: rgb(14, 1, 1);
+    cursor: pointer;
+    display: flex;
+    width: 20%;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 5px 35px;
+    height: 55px;
+    margin: 0px;
+}
+
+.form{
+    top: 10px;
+    position: absolute;
+    padding: 30px 20px;
+    padding-left: 50px;
+    margin-left: 500px;
+    width: 500px;
+    height: 80%;
+    color: #0e0101;
+    font-weight: bolder;
+    background-color: rgba(243, 238, 238, 0.412);
+    box-shadow: 0 50px 50px rgba(0,0,0,0.35);
+}
+.form h2{
+    color: #120101;
+    font-size: 30px;
+    font-weight: 500;
+    font-weight: bold;
+    
+}
+.form span {
+    font-weight: bold;
+}
+.formbox{
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding-top: 30px;
+    padding-left: 5px;
+}
+.inputbox.w50{
+    position: relative;
+    margin-bottom: 35px;
+    width: 50%;
+}
+.inputbox.w100{
+    position: relative;
+    margin-bottom: 10px;
+    width: 100%;
+
+}
+.inputbox input{
+    width: 60%;
+    resize: none;
+    padding: 3px 0px;
+    font-size: 17px;
+    font-weight: 300;
+    color: #fff;
+    border: none;
+    outline: none;
+    border: 0.1px solid white;
+    background:transparent;
+}
+.inputbox textarea{
+    width: 100%;
+    resize: none;
+    padding: 3px 0px;
+    font-size: 17px;
+    font-weight: 300;
+    color: #fff;
+    border: none;
+    outline: none;
+    border: 0.1px solid white;
+    background: transparent; 
+}
+.inputbox textarea{
+    height: 120px;
+}
+.inputbox span{
+    position: absolute;
+    left: 0;
+    padding: 2px 10px ;
+    pointer-events: none;
+    font-size: 18px;
+    font-weight: 300;
+    transition: 0.3s;
+}
+.inputbox input:focus ~ span,
+.inputbox input:valid ~ span,
+.inputbox textarea:focus ~ span,
+.inputbox textarea:valid ~ span{
+    transform: translatey(-30px);
+}
+
+.inputbox.w100 button.btn {
+    width: 100%;
+    background:transparent;
+    color: #fff;
+    border: 2px solid #fdfdfe;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    outline: none;
+    margin-top: 20px;
+}
+
+

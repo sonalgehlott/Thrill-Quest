@@ -1,0 +1,109 @@
+body {
+    font-family: Arial, sans-serif;
+    position: relative;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: #244ef5;
+    color: white;
+    text-align: center;
+    position: fixed;
+    padding: 1em 0;
+    top: 0;
+    width: 100%;
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+#booking-form {
+    background-color: #d1f0c9;
+    padding: 60px; /* Reduce the padding to decrease the size */
+    border-radius: 10px;
+    position: fixed;
+    right: 2px;
+    top: 111px;
+    width: 300px;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 8px;
+}
+
+select {
+    height: 35px; /* Adjust the height as needed */
+    font-size: 14px;
+}
+
+option {
+    height: 35px; /* Adjust the height as needed */
+    font-size: 14px;
+}
+
+input {
+    padding: 8px;
+    margin-bottom: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #244ef5;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+footer {
+    background-color: #244ef5;
+    color: white;
+    text-align: center;
+    padding: 1em 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+h2 {
+    margin-top: -15px; /* Reduce the margin to shift heading upwards */
+}
+
+@keyframes moveLeftToRight {
+    0% { left: -100%; }
+    100% { left: 100%; }
+}
+
+header h1 {
+    position: relative; /* Change to relative positioning */
+    font-family: "Times New Roman", Times, serif;
+    animation: moveLeftToRight 10s linear infinite; /* Adjust duration and timing function as needed */
+}
+
+.background-image {
+    position: absolute;
+    top: 11px; /* Adjust as needed */
+    left: 0px; /* Adjust as needed */
+    width: auto; /* Adjust the width percentage */
+    height: auto; /* Maintain aspect ratio */
+    max-width: calc(100% - 34px); /* Adjust based on the width of the booking form */
+    max-height: calc(100vh - 34px); /* Adjust based on the height of the header */
+}
+
+
+
